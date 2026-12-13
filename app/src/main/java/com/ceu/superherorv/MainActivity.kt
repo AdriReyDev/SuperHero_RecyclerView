@@ -5,6 +5,9 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import com.ceu.superherorv.adapter.SuperheroAdapter
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -16,5 +19,14 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+    initRecyclerAdapter()
+    }
+    private fun initRecyclerAdapter(){
+//        Buscar por id
+        val recyclerView = findViewById<RecyclerView>(R.id.recyclerSuperHero)
+//        Colocador de filas
+        recyclerView.layoutManager = LinearLayoutManager(this)
+//        Colocamos nuestro adapter
+        recyclerView.adapter = SuperheroAdapter(SuperheroProvider.superheroList)
     }
 }
