@@ -4,6 +4,7 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.bumptech.glide.Glide
 import com.ceu.superherorv.R
 import com.ceu.superherorv.SuperHero
 
@@ -17,5 +18,6 @@ class SuperheroViewHolder (view: View): RecyclerView.ViewHolder(view) {
         superHero.text = superHeroModel.superhero
         realName.text = superHeroModel.realName
         publisher.text = superHeroModel.publisher
+        Glide.with(photo.context).load(superHeroModel.photo).into(photo) // Descarga y pinta la foto
     }
 }
