@@ -6,7 +6,7 @@ class SuperheroProvider {
         val superheroList = listOf< SuperHero>(
             SuperHero(
                 "KotlinMan", "JetBrains", "AristiDevs",
-                "https://cursokotlin.com/wp-content/uploads/2020/09/Webp.net-compressimage.jpg"
+                "https://superkotlin.com/wp-content/uploads/2017/06/superkotlinman-1030x728.png"
             ),
             SuperHero(
                 "Spiderman", "Marvel", "Peter Parker",
